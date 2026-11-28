@@ -6,6 +6,13 @@
             "kind": 0
         },
         {
+    "servers": [
+        {
+            "name": "My axckck V3",
+            "address": "https://axckck.prod.page/",
+            "kind": 0
+        },
+        {
             "name": "SideStore (.app)",
             "address": "https://ani.sidestore.app",
             "kind": 0
